@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaaS 环境切换</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🌐 环境切换</h1>
+      <div class="current-env" id="currentEnv">
+        <span class="label">当前环境:</span>
+        <span class="value" id="currentEnvValue">加载中...</span>
+      </div>
+    </div>
+
+    <div class="env-list" id="envList">
+      <!-- 环境列表将通过 JS 动态生成 -->
+    </div>
+
+    <div class="footer">
+      <button class="btn-refresh" id="refreshBtn">🔄 刷新页面</button>
+      <button class="btn-info" id="infoBtn">ℹ️ 查看详情</button>
+    </div>
+
+    <div class="info-panel" id="infoPanel" style="display: none;">
+      <div class="info-content">
+        <h3>环境信息</h3>
+        <div class="info-item">
+          <span class="info-label">当前环境:</span>
+          <span class="info-value" id="infoCurrentEnv">-</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">路径前缀:</span>
+          <span class="info-value" id="infoPath">-</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">后端地址:</span>
+          <span class="info-value" id="infoUrl">-</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">localStorage:</span>
+          <span class="info-value" id="infoStorage">-</span>
+        </div>
+        <button class="btn-close" id="closeInfoBtn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
